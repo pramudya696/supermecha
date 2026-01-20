@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Robotika Futuristik</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #07070c;
+    color: #eaeaff;
+    line-height: 1.8;
+  }
+
+  /* ===== HEADER NEOBEAST ===== */
+  header {
+    height: 60vh;
+    background-image: url("img/header-robot.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+
+  header::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      120deg,
+      rgba(0,246,255,0.35),
+      rgba(255,43,214,0.35),
+      rgba(123,63,228,0.35)
+    );
+  }
+
+  header div {
+    position: relative;
+    z-index: 1;
+  }
+
+  header h1 {
+    font-size: 56px;
+    margin: 0;
+    color: #00F6FF;
+    text-shadow:
+      0 0 10px #00F6FF,
+      0 0 25px #FF2BD6,
+      0 0 45px #7B3FE4;
+  }
+
+  header p {
+    margin-top: 12px;
+    font-size: 20px;
+    color: #FF2BD6;
+    text-shadow: 0 0 15px #FF2BD6;
+  }
+
+  section {
+    max-width: 900px;
+    margin: auto;
+    padding: 60px 20px;
+  }
+
+  h2 {
+    font-size: 32px;
+    color: #FF2BD6;
+    border-bottom: 2px solid #00F6FF;
+    padding-bottom: 8px;
+    margin-bottom: 25px;
+    text-shadow: 0 0 12px #FF2BD6;
+  }
+
+  /* ===== GAMBAR ===== */
+  .center-img {
+    width: 100%;
+    max-width: 720px;
+    margin: 40px auto;
+    display: block;
+    border-radius: 14px;
+    box-shadow:
+      0 0 20px #00F6FF,
+      0 0 40px #7B3FE4;
+  }
+
+  .side-img {
+    float: right;
+    width: 300px;
+    margin: 0 0 20px 25px;
+    border-radius: 14px;
+    box-shadow:
+      0 0 18px #FF2BD6,
+      0 0 35px #7B3FE4;
+  }
+
+  ul li {
+    margin-bottom: 10px;
+  }
+
+  footer {
+    text-align: center;
+    font-size: 12px;
+    color: #aaa;
+    padding: 30px 0;
+    clear: both;
+    text-shadow: 0 0 6px #7B3FE4;
+  }
+</style>
+
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div>
+    <h1>ROBOTIKA</h1>
+    <p>Futuristic Technology & Automation</p>
+  </div>
+</header>
+
+<!-- PENGERTIAN -->
+<section>
+  <h2>Pengertian Robotika</h2>
+  <p>
+    Robotika adalah cabang ilmu dan teknologi yang mempelajari perancangan,
+    pembuatan, pengoperasian, serta pengembangan robot dengan menggabungkan
+    teknik mesin, elektro, dan ilmu komputer.
+  </p>
+  <p>
+    Robot dikembangkan untuk meningkatkan efisiensi kerja, keselamatan manusia,
+    serta mendukung berbagai aktivitas industri dan layanan modern.
+  </p>
+</section>
+
+<!-- GAMBAR TENGAH -->
+<img class="center-img" src="img/middle-robot.jpg">
+
+<!-- BIDANG APLIKASI -->
+<section>
+  <h2>Bidang Aplikasi Robotika</h2>
+  <p>
+    Dalam industri manufaktur, robot digunakan untuk otomatisasi produksi,
+    pengelasan, dan perakitan. Di bidang kesehatan, robot membantu operasi
+    presisi dan rehabilitasi pasien.
+  </p>
+  <p>
+    Robot juga dimanfaatkan di pertanian, eksplorasi luar angkasa, dan layanan
+    publik. Dengan dukungan kecerdasan buatan, robot kini mampu beradaptasi
+    dan mengambil keputusan secara mandiri.
+  </p>
+</section>
+
+<!-- CONTOH ROBOT -->
+<section>
+  <h2>Contoh Robot</h2>
+  <img class="side-img" src="img/side-robot.jpg">
+  <ul>
+    <li><b>Humanoid:</b> Robot menyerupai manusia.</li>
+    <li><b>Fixed Robot:</b> Robot tetap untuk produksi.</li>
+    <li><b>Mobile Robot:</b> Robot yang dapat berpindah.</li>
+    <li><b>Bug Robot:</b> Robot kecil terinspirasi serangga.</li>
+  </ul>
+</section>
+
+<footer>
+  by Pramudya Wardana / 1124100144 / Teknik Informatika
+</footer>
+
+</body>
+</html>
